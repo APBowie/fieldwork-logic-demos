@@ -37,3 +37,18 @@ A runnable, synthetic demo of Framework #3 using `eos_sample_input.csv` and `eos
 ### How to run
 ```bash
 python3 eos_scoring_demo.py
+
+
+## Tech Stack
+Lightweight, transparent, and reproducible — built with standard data libraries and direct API connectors (Meta Marketing API, Google Ads API, U.S. Census, BEA):
+- `pandas`
+- `numpy`
+- `requests`
+- `openpyxl`
+
+---
+
+## Contact
+Interested in running one of these engines on your own data?
+- **Web:** [fieldworklogic.co](https://fieldworklogic.co)
+- **Email:** hello@fieldworklogic.co

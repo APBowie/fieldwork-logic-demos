@@ -25,7 +25,7 @@ Prioritizes multi-market event or campaign portfolios into clear strategic quadr
 
 ---
 
-## Live Walkthrough: Event / Portfolio Prioritization Matrix  
+## Live Walkthrough: Event / Portfolio Prioritization Matrix (EOS)
 
 A runnable, synthetic demo of Framework #3 using `eos_sample_input.csv` and `eos_scoring_demo.py`:
 - **X-Score (Market Scale):** `0.50 × (Scaled Demand / Median)` + `0.50 × (Attendance / Median)`
@@ -37,7 +37,9 @@ A runnable, synthetic demo of Framework #3 using `eos_sample_input.csv` and `eos
 ### How to run
 ```bash
 python3 eos_scoring_demo.py
+```
 
+---
 
 ## Tech Stack
 Lightweight, transparent, and reproducible — built with standard data libraries and direct API connectors (Meta Marketing API, Google Ads API, U.S. Census, BEA):

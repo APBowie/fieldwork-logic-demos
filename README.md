@@ -25,16 +25,15 @@ Prioritizes multi-market event or campaign portfolios into clear strategic quadr
 
 ---
 
-## Tech Stack
-Lightweight, transparent, and reproducible — built with standard data libraries and direct API connectors (Meta Marketing API, Google Ads API, U.S. Census, BEA):
-- `pandas`
-- `numpy`
-- `requests`
-- `openpyxl`
+## Live Walkthrough: Event / Portfolio Prioritization Matrix  
 
----
+A runnable, synthetic demo of Framework #3 using `eos_sample_input.csv` and `eos_scoring_demo.py`:
+- **X-Score (Market Scale):** `0.50 × (Scaled Demand / Median)` + `0.50 × (Attendance / Median)`
+- **Y-Score (Commercial Yield):** `0.60 × (Revenue / Median)` + `0.40 × Efficiency Multiplier`
+  - Efficiency Multiplier = `Median CPA / Event CPA` (clamped between `0.50` and `1.50`; defaults to `1.00` when CPA is missing)
+- **Quadrant Assignment:** Q1 Leaders, Q2 High-Yield Specialists, Q3 Challengers, Q4 Defensive Maintenance
+- **Budget Allocation:** Proportional share of `Composite EOS (X × Y)` applied to the total budget pool.
 
-## Contact
-Interested in running one of these engines on your own data?
-- **Web:** [fieldworklogic.co](https://fieldworklogic.co)
-- **Email:** hello@fieldworklogic.co
+### How to run
+```bash
+python3 eos_scoring_demo.py

@@ -1,0 +1,11 @@
+event_name,topic_type,country,hist_cpa,topic_peak_vol,market_factor,hist_attendance,hist_revenue
+IT Symposium US,IT Symposium/Xpo,US,110,3600,1.00,3200,4500000
+Security Summit UK,Security & Risk,UK,140,4400,0.90,2500,3100000
+CIO Forum JP,CIO Leadership,Japan,,1000,0.75,450,1800000
+Risk Summit ES,Enterprise Risk,Spain,210,480,0.65,600,650000
+Data & Analytics Summit US,Data & Analytics,US,125,3100,1.00,2800,3800000
+Supply Chain Expo BR,Supply Chain,Brazil,165,1500,0.80,1400,1200000
+Digital Workplace UK,Digital Workplace,UK,130,2200,0.90,1900,2100000
+Application Innovation IN,App Innovation,India,95,1800,0.70,1100,900000
+Cloud Infrastructure US,Cloud Strategy,US,150,2900,1.00,2400,3400000
+Sourcing & Vendor Summit AU,Sourcing,Australia,,900,0.85,700,1100000
